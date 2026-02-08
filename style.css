@@ -1,0 +1,17 @@
+div.header{text-align: center; background-color: rgb(218, 233, 255); border: solid 2px #B0AA94;}
+.header h1{text-align: center;}
+.header p {text-align: center; width: 250;}
+div.experience{background-color: #f1ead0; text-align: center; align-content: center; width: 50%; border: solid 2px #B0AA94;}
+.experience h3{font-style: italic;}
+.experience ul{padding-left: 0%; list-style-position: inside;}
+
+div.ExCur{text-align: center; background-color: wheat; border: solid 2px #B0AA94;}
+.ExCur h3{font-style: italic;}
+
+div.Educ{text-align: center; background-color: rgb(255, 238, 218); width: 50%; border:solid 2px #B0AA94;}
+.Educ h3{font-style: italic;}
+ul{list-style-position: inside;}
+div{margin: 5px;}
+body{background-color: #31312C; color: #31312C;}
+
+div.Hobbies{text-align: center; background-color: rgb(196, 238, 215); border:solid 2px #B0AA94;}
